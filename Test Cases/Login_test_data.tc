@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Login_test_data</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0d566f72-8da4-48e5-8e86-78fb3952e80b</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>c967cd8c-1420-4f2c-8a91-1bd5ca493f91</id>
+      <iterationEntity>
+         <iterationType>ALL</iterationType>
+         <value></value>
+      </iterationEntity>
+      <testDataId>Data Files/LoginData</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId>c967cd8c-1420-4f2c-8a91-1bd5ca493f91</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>email</value>
+      <variableId>1c46f629-a925-4b7f-82a5-b2c867e10dd1</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId>c967cd8c-1420-4f2c-8a91-1bd5ca493f91</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>password</value>
+      <variableId>602dfb55-0ea9-4c98-b2f0-b364b628f183</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId>c967cd8c-1420-4f2c-8a91-1bd5ca493f91</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>expected_msg</value>
+      <variableId>177056a2-d7e5-46b0-b4b7-746db41bc4e1</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>1c46f629-a925-4b7f-82a5-b2c867e10dd1</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>602dfb55-0ea9-4c98-b2f0-b364b628f183</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>177056a2-d7e5-46b0-b4b7-746db41bc4e1</id>
+      <masked>false</masked>
+      <name>expected_msg</name>
+   </variable>
+</TestCaseEntity>

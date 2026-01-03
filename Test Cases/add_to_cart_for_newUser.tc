@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Add to cart for new user</description>
+   <name>add_to_cart_for_newUser</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9961aebd-9354-4639-8fc3-a6f7fe3903ac</testCaseGuid>
+</TestCaseEntity>
